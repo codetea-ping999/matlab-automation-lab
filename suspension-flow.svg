@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="360" viewBox="0 0 1080 360" fill="#e9f5ff" font-family="Arial,sans-serif"><title>Quarter-car sweep · illustrative data</title>
+<rect x="0" y="0" width="1080" height="360" rx="0" fill="#101e32"/>
+<text x="34" y="47" font-size="21" font-weight="700" fill="#63e3cf">01   MODEL</text>
+<rect x="39" y="74" width="231" height="44" rx="7" fill="#324d68"/>
+<text x="108" y="104" font-size="22" font-weight="700" fill="#e9f5ff">BODY</text>
+<path d="M99 118v12l-23 9 46 14-46 14 46 14-23 9v14" fill="none" stroke="#ffae67" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M211 118v47m-16 0h32m-37-18v39h42v-39m-21 39v18" fill="none" stroke="#63e3cf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="53" y="205" width="203" height="35" rx="6" fill="#526d88"/>
+<path d="M155 241v9l-20 7 40 11-40 11 20 7v11" fill="none" stroke="#e9f5ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 301h88l16-6h48l16 6h65" fill="none" stroke="#63e3cf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="341" y="47" font-size="21" font-weight="700" fill="#63e3cf">02   PARAMETER SWEEP</text>
+<path d="M341 94h357" fill="none" stroke="#30425c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 143h357" fill="none" stroke="#30425c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 192h357" fill="none" stroke="#30425c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 241h357" fill="none" stroke="#30425c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 290h357" fill="none" stroke="#30425c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 192 L341 192.0 L345 170.4 L349 150.8 L353 133.7 L357 119.6 L361 108.8 L365 101.6 L369 98.0 L373 98.0 L377 101.4 L381 107.8 L385 116.9 L389 128.3 L393 141.3 L397 155.4 L401 170.2 L405 184.9 L409 199.1 L413 212.3 L417 224.1 L421 234.1 L425 242.0 L429 247.7 L433 251.2 L437 252.3 L441 251.2 L445 248.0 L449 243.0 L453 236.4 L457 228.6 L461 219.9 L465 210.6 L469 201.2 L473 191.9 L477 183.1 L481 175.1 L485 168.1 L489 162.4 L493 158.0 L497 155.1 L501 153.7 L505 153.7 L509 155.1 L513 157.7 L517 161.5 L521 166.1 L525 171.4 L529 177.2 L533 183.2 L537 189.2 L541 195.0 L545 200.3 L549 205.1 L553 209.2 L557 212.4 L561 214.7 L565 216.1 L569 216.6 L573 216.1 L577 214.8 L581 212.8 L585 210.1 L589 206.9 L593 203.3 L597 199.5 L601 195.7 L605 191.9 L609 188.3 L613 185.1 L617 182.2 L621 179.9 L625 178.1 L629 177.0 L633 176.4 L637 176.4 L641 177.0 L645 178.0 L649 179.6 L653 181.5 L657 183.6 L661 186.0 L665 188.4 L669 190.9 L673 193.2 L677 195.4 L681 197.4 L685 199.0 L689 200.3 L693 201.3 L697 201.8" fill="none" stroke="#ffae67" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 192 L341 192.0 L345 164.5 L349 141.4 L353 123.8 L357 112.0 L361 106.4 L365 106.5 L369 112.0 L373 121.8 L377 135.0 L381 150.3 L385 166.8 L389 183.1 L393 198.4 L397 211.8 L401 222.7 L405 230.6 L409 235.3 L413 236.9 L417 235.6 L421 231.7 L425 225.8 L429 218.3 L433 210.0 L437 201.4 L441 193.1 L445 185.5 L449 179.0 L453 174.1 L457 170.7 L461 168.9 L465 168.7 L469 170.0 L473 172.6 L477 176.0 L481 180.1 L485 184.6 L489 189.0 L493 193.2 L497 196.9 L501 200.0 L505 202.2 L509 203.6 L513 204.2 L517 203.9 L521 202.9 L525 201.4 L529 199.4 L533 197.2 L537 194.9 L541 192.6 L545 190.5 L549 188.7 L553 187.3 L557 186.3 L561 185.8 L565 185.7 L569 186.0 L573 186.6 L577 187.5 L581 188.6 L585 189.8 L589 191.0 L593 192.2 L597 193.2 L601 194.1 L605 194.7 L609 195.1 L613 195.3 L617 195.2 L621 195.0 L625 194.6 L629 194.1 L633 193.5 L637 192.9 L641 192.2 L645 191.7 L649 191.2 L653 190.8 L657 190.5 L661 190.3 L665 190.3 L669 190.4 L673 190.5 L677 190.8 L681 191.0 L685 191.4 L689 191.7 L693 192.0 L697 192.3" fill="none" stroke="#63e3cf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="635" y="326" font-size="20" font-weight="700" fill="#e9f5ff">time</text>
+<text x="754" y="47" font-size="21" font-weight="700" fill="#63e3cf">03   REPORT</text>
+<text x="754" y="115" font-size="39" font-weight="700" fill="#e9f5ff">Peak limits</text>
+<text x="755" y="166" font-size="26" font-weight="700" fill="#e9f5ff">Body acceleration</text>
+<text x="755" y="208" font-size="26" font-weight="700" fill="#e9f5ff">Suspension travel</text>
+<rect x="755" y="259" width="271" height="54" rx="8" fill="#63e3cf"/>
+<text x="797" y="295" font-size="21" font-weight="700" fill="#101e32">CSV  +  Markdown</text>
+</svg>
